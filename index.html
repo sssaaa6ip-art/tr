@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حل التكاملات - الواجب </title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap');
+
+        :root {
+            --primary-color: #4a90e2;
+            --secondary-color: #f5f7fa;
+            --text-color: #2c3e50;
+            --accent-color: #e74c3c;
+            --success-color: #27ae60;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .problem-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            border-right: 5px solid var(--primary-color);
+            transition: transform 0.2s;
+        }
+
+        .problem-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .problem-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+        }
+
+        .problem-number {
+            background: var(--primary-color);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-left: 15px;
+            font-size: 1.2rem;
+        }
+
+        .problem-title {
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--text-color);
+        }
+
+        .math-container {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+            text-align: left;
+            direction: ltr;
+            overflow-x: auto;
+        }
+
+        .step {
+            margin: 15px 0;
+            padding: 10px;
+            background: #fff;
+            border-right: 4px solid var(--primary-color);
+            text-align: right;
+        }
+
+        .step-label {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .final-answer {
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            color: var(--success-color);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            font-weight: bold;
+            text-align: center;
+            border: 2px solid #81c784;
+            font-size: 1.2rem;
+        }
+
+        .final-answer .math-container {
+            background: transparent;
+            padding: 0;
+            margin: 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            border-top: 1px solid #ddd;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.5rem; }
+            .problem-card { padding: 15px; }
+            .math-container { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>حل التكاملات</h1>
+        <p>الواجب المنزلي - حساب التفاضل والتكامل</p>
+    </header>
+
+    <!-- Problem 1 -->
+    <div class="problem-card">
+        <div class="problem-header">
+            <div class="problem-number">1</div>
+            <div class="problem-title">تكامل الدالة الأسية</div>
+        </div>
+        
+        <div class="step">
+            <div class="step-label">المسألة:</div>
+            <div class="math-container">
+                $$\int e^{2x} \, dx$$
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-label">الحل:</div>
+            <div class="math-container">
+                $$= \frac{1}{2} e^{2x} + C$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Problem 2 -->
+    <div class="problem-card">
+        <div class="problem-header">
+            <div class="problem-number">2</div>
+            <div class="problem-title">تكامل كسري</div>
+        </div>
+        
+        <div class="step">
+            <div class="step-label">المسألة:</div>
+            <div class="math-container">
+                $$\int \frac{e^x}{1 + e^x} \, dx$$
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-label">الحل:</div>
+            <div class="math-container">
+                $$= \ln(1 + e^x) + C$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Problem 3 -->
+    <div class="problem-card">
+        <div class="problem-header">
+            <div class="problem-number">3</div>
+            <div class="problem-title">تكامل بالدالة المركبة</div>
+        </div>
+        
+        <div class="step">
+            <div class="step-label">المسألة:</div>
+            <div class="math-container">
+                $$\int x^3 e^{x^4} \, dx$$
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-label">الخطوة 1:</div>
+            <div class="math-container">
+                $$= \frac{1}{4} \int 4x^3 e^{x^4} \, dx$$
+            </div>
+        </div>
+
+        <div class="final-answer">
+            <div class="step-label">الإجابة النهائية:</div>
+            <div class="math-container">
+                $$= \frac{1}{4} e^{x^4} + C$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Problem 4 -->
+    <div class="problem-card">
+        <div class="problem-header">
+            <div class="problem-number">4</div>
+            <div class="problem-title">تكامل بالجذر</div>
+        </div>
+        
+        <div class="step">
+            <div class="step-label">المسألة:</div>
+            <div class="math-container">
+                $$\int \frac{e^{\sqrt{y+1}}}{\sqrt{y+1}} \, dy$$
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-label">الخطوة 1:</div>
+            <div class="math-container">
+                $$= 2 \int \frac{1}{2\sqrt{y+1}} e^{\sqrt{y+1}} \, dy$$
+            </div>
+        </div>
+
+        <div class="final-answer">
+            <div class="step-label">الإجابة النهائية:</div>
+            <div class="math-container">
+                $$= 2e^{\sqrt{y+1}} + C$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Problem 5 -->
+    <div class="problem-card">
+        <div class="problem-header">
+            <div class="problem-number">5</div>
+            <div class="problem-title">تكامل كسري مع الجذر</div>
+        </div>
+        
+        <div class="step">
+            <div class="step-label">المسألة:</div>
+            <div class="math-container">
+                $$\int \frac{dy}{\sqrt{y} \cdot e^{\sqrt{y}}}$$
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-label">الخطوة 1:</div>
+            <div class="math-container">
+                $$= \int e^{-\sqrt{y}} \cdot \frac{1}{\sqrt{y}} \, dy$$
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-label">الخطوة 2:</div>
+            <div class="math-container">
+                $$= -2 \int -\frac{1}{2\sqrt{y}} e^{-\sqrt{y}} \, dy$$
+            </div>
+        </div>
+
+        <div class="final-answer">
+            <div class="step-label">الإجابة النهائية:</div>
+            <div class="math-container">
+                $$= -2e^{-\sqrt{y}} + C$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Problem 6 -->
+    <div class="problem-card">
+        <div class="problem-header">
+            <div class="problem-number">6</div>
+            <div class="problem-title">تكامل محدد</div>
+        </div>
+        
+        <div class="step">
+            <div class="step-label">المسألة:</div>
+            <div class="math-container">
+                $$\int_{-\ln 3}^{\ln 3} \frac{e^x}{e^x + 4} \, dx$$
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-label">الخطوة 1:</div>
+            <div class="math-container">
+                $$= \left[ \ln(e^x + 4) \right]_{-\ln 3}^{\ln 3}$$
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-label">الخطوة 2:</div>
+            <div class="math-container">
+                $$= \ln(e^{\ln 3} + 4) - \ln(e^{-\ln 3} + 4)$$
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-label">الخطوة 3:</div>
+            <div class="math-container">
+                $$= \ln(3 + 4) - \ln\left(\frac{1}{3} + 4\right)$$
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-label">الخطوة 4:</div>
+            <div class="math-container">
+                $$= \ln(7) - \ln\left(\frac{13}{3}\right)$$
+            </div>
+        </div>
+
+        <div class="final-answer">
+            <div class="step-label">الإجابة النهائية:</div>
+            <div class="math-container">
+                $$= \ln\left(\frac{21}{13}\right)$$
+            </div>
+        </div>
+    </div>
+
+    <!-- Problem 7 -->
+    <div class="problem-card">
+        <div class="problem-header">
+            <div class="problem-number">7</div>
+            <div class="problem-title">تكامل محدد بالأس السالب</div>
+        </div>
+        
+        <div class="step">
+            <div class="step-label">المسألة:</div>
+            <div class="math-container">
+                $$\int_{1}^{\sqrt{2}} x e^{-x^2} \, dx$$
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-label">الخطوة 1:</div>
+            <div class="math-container">
+                $$= -\frac{1}{2} \left[ e^{-x^2} \right]_{1}^{\sqrt{2}}$$
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-label">الخطوة 2:</div>
+            <div class="math-container">
+                $$= -\frac{1}{2} \left( e^{-2} - e^{-1} \right)$$
+            </div>
+        </div>
+
+        <div class="final-answer">
+            <div class="step-label">الإجابة النهائية:</div>
+            <div class="math-container">
+                $$= \frac{1}{2} \left( e^{-1} - e^{-2} \right)$$
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Programmed and formatted by: Ali Adnan
+    </footer>
+</div>
+
+</body>
+</html>
